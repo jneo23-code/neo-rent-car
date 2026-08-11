@@ -1,0 +1,8 @@
+<!ELEMENT vehiculos (vehiculo+)>
+
+<!ELEMENT vehiculo (modelo, año, precio, imagen)>
+
+<!ELEMENT modelo (#PCDATA)>
+<!ELEMENT año (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>

@@ -1,0 +1,601 @@
+:root{
+    --azul:#0F172A;
+    --dorado:#F59E0B;
+    --blanco:#FFFFFF;
+    --gris:#E5E7EB;
+    --oscuro:#020617;
+}
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:var(--azul);
+
+    padding:20px 50px;
+
+    position:sticky;
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.navbar h1{
+    color:var(--blanco);
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    color:var(--dorado);
+}
+
+/* HERO */
+
+.hero{
+    background-image:url("banner.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    height:85vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.35);
+}
+
+.hero-content{
+    position:relative;
+
+    text-align:center;
+
+    max-width:600px;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.15);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:20px;
+
+    color:white;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+.hero-content h2{
+    font-size:2.8rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:var(--dorado);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ffb300;
+    transform:translateY(-5px);
+}
+
+/* VEHICULOS DESTACADOS */
+
+.destacados{
+    padding:80px 50px;
+    text-align:center;
+}
+
+.destacados h2{
+    font-size:2.5rem;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:30px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:var(--azul);
+    margin-bottom:15px;
+}
+
+/* BENEFICIOS */
+
+.beneficios{
+    padding:80px 50px;
+    background:white;
+    text-align:center;
+}
+
+.beneficios h2{
+    font-size:2.5rem;
+    margin-bottom:40px;
+}
+
+/* ESTADISTICAS */
+
+.estadisticas{
+    background:var(--azul);
+    color:white;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    text-align:center;
+
+    padding:60px 20px;
+}
+
+.stat h3{
+    color:var(--dorado);
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.stat p{
+    font-size:1.1rem;
+}
+
+/* ABOUT */
+
+.about-banner{
+    max-width:1000px;
+
+    margin:80px auto 50px;
+
+    text-align:center;
+
+    padding:40px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.about-banner h2{
+    color:var(--azul);
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.about-banner p{
+    max-width:850px;
+    margin:auto;
+
+    line-height:1.9;
+    font-size:1.1rem;
+}
+
+.empresa-info{
+    max-width:1200px;
+
+    margin:40px auto 100px;
+
+    padding:0 30px;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+}
+
+.info-box{
+    background:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    border-top:5px solid var(--dorado);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.info-box h3{
+    color:var(--azul);
+
+    margin-bottom:20px;
+
+    font-size:1.8rem;
+}
+
+.info-box p{
+    line-height:1.8;
+}
+
+.info-box ul{
+    margin-left:20px;
+    line-height:2;
+}
+
+/* CATALOGO */
+
+.catalog-header{
+    text-align:center;
+    padding:80px 20px 40px;
+}
+
+.catalog-header h2{
+    font-size:3rem;
+    color:var(--azul);
+    margin-bottom:20px;
+}
+
+.catalog-header p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.catalog-grid{
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:40px;
+}
+
+.catalog-card{
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.catalog-card:hover{
+    transform:translateY(-10px);
+}
+
+.catalog-card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.catalog-card h3{
+    padding:20px 20px 10px;
+    color:var(--azul);
+}
+
+.catalog-card p{
+    padding:0 20px 25px;
+    line-height:1.6;
+}
+
+/* FOOTER */
+
+footer{
+    background:var(--oscuro);
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+/* TABLET */
+
+@media(max-width:991px){
+
+    .hero-content h2{
+        font-size:2.2rem;
+    }
+
+    .empresa-info{
+        grid-template-columns:1fr;
+    }
+}
+
+/* MOVIL */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .navbar ul{
+        flex-direction:column;
+        text-align:center;
+        gap:10px;
+    }
+
+/* ESCRITORIO */
+@media(min-width: 1025px){
+
+.catalog-grid{
+
+grid-template-columns:repeat(3,1fr);
+}
+
+}   
+
+
+    .hero{
+        height:70vh;
+    }
+
+    .hero-content{
+        width:90%;
+        padding:25px;
+    }
+
+    .hero-content h2{
+        font-size:2rem;
+    }
+
+    .destacados,
+    .beneficios{
+        padding:50px 20px;
+    }
+
+    .estadisticas{
+        grid-template-columns:1fr;
+        gap:30px;
+    }
+
+    .empresa-info{
+        grid-template-columns:1fr;
+    }
+}
+
+.catalog-header{
+    text-align:center;
+    padding:80px 20px 40px;
+}
+
+.catalog-header h2{
+    font-size:3rem;
+    color:#0F172A;
+    margin-bottom:20px;
+}
+
+.catalog-header p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.catalog-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+
+    max-width:1400px;
+    margin:auto;
+    padding:40px;
+}
+
+.catalog-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.catalog-card:hover{
+    transform:translateY(-10px);
+}
+
+.catalog-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.catalog-card h3{
+    padding:20px 20px 10px;
+    color:#0F172A;
+}
+
+.catalog-card p{
+    padding:0 20px 25px;
+    line-height:1.6;
+}
+
+.contact-section{
+
+    max-width:900px;
+
+    margin:80px auto;
+
+    padding:40px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    text-align:center;
+}
+
+.contact-section h2{
+
+    font-size:3rem;
+
+    color:#0F172A;
+
+    margin-bottom:20px;
+}
+
+.contact-section p{
+
+    margin-bottom:30px;
+}
+
+.contact-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:1rem;
+}
+
+.contact-form button{
+
+    background:#F59E0B;
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    font-weight:bold;
+}
+
+.contact-form button:hover{
+
+    background:#d97706;
+}
+
+.reservar-btn{
+    display:inline-block;
+
+    margin:20px;
+
+    padding:12px 25px;
+
+    background:#F59E0B;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.reservar-btn:hover{
+    background:#d97706;
+    transform:translateY(-3px);
+}
+
+.featured-link{
+    text-decoration:none;
+    color:inherit;
+}

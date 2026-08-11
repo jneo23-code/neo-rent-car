@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="vehiculos.xsl"?>
+<!DOCTYPE vehiculos SYSTEM "vehiculos.dtd">
+
+<vehiculos>
+
+    <vehiculo>
+        <modelo>Toyota Corolla</modelo>
+        <año>2020</año>
+        <precio>45 dolares</precio>
+        <imagen>toyota corolla.jpeg</imagen>
+    </vehiculo>
+
+    <vehiculo>
+        <modelo>Honda Civic</modelo>
+        <año>2020</año>
+        <precio>50 dolares</precio>
+        <imagen>Honda_Civic.jpg</imagen>
+    </vehiculo>
+
+    <vehiculo>
+        <modelo>Hyundai Tucson</modelo>
+        <año>2022</año>
+        <precio>65 dolares</precio>
+        <imagen>Hiunday-Tucson.jpeg</imagen>
+    </vehiculo>
+
+    <vehiculo>
+        <modelo>Kia Sportage</modelo>
+        <año>2022</año>
+        <precio>65 dolares</precio>
+        <imagen>Kia-Sportage.jpeg</imagen>
+    </vehiculo>
+
+    <vehiculo>
+        <modelo>Toyota RAV4</modelo>
+        <año>2022</año>
+        <precio>70 dolares</precio>
+        <imagen>toyota_rav4.jpeg</imagen>
+    </vehiculo>
+
+    <vehiculo>
+        <modelo>BMW X5</modelo>
+        <año>2023</año>
+        <precio>120 dolares</precio>
+        <imagen>BMW_X5.jpg</imagen>
+    </vehiculo>
+
+</vehiculos>
